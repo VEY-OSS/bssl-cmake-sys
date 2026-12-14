@@ -353,6 +353,7 @@ add_library(
   src/crypto/dh/dh_asn1.cc
   src/crypto/dh/params.cc
   src/crypto/digest/digest_extra.cc
+  src/crypto/digest/p_keccak.cc
   src/crypto/dsa/dsa.cc
   src/crypto/dsa/dsa_asn1.cc
   src/crypto/ec/ec_asn1.cc
@@ -372,7 +373,6 @@ add_library(
   src/crypto/evp/p_ec.cc
   src/crypto/evp/p_ed25519.cc
   src/crypto/evp/p_hkdf.cc
-  src/crypto/evp/p_keccak.cc
   src/crypto/evp/p_mldsa.cc
   src/crypto/evp/p_mlkem.cc
   src/crypto/evp/p_rsa.cc
